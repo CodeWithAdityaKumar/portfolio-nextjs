@@ -1,0 +1,171 @@
+{
+  "featured": [
+    {
+      "id": "ecommerce-platform",
+      "title": "E-commerce Platform",
+      "description": "A full-stack e-commerce platform built with React and Node.js",
+      "longDescription": "A comprehensive e-commerce solution that features product listings, user authentication, shopping cart functionality, checkout process, and admin dashboard for managing products and orders.",
+      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80",
+      "tags": ["web", "React", "Node.js", "MongoDB"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": true
+    },
+    {
+      "id": "task-management",
+      "title": "Task Management App",
+      "description": "A task management application with real-time updates",
+      "longDescription": "This task management application allows users to create, organize, and track their tasks with real-time updates. Features include drag-and-drop task organization, priority levels, due dates, and team collaboration.",
+      "image": "https://images.unsplash.com/photo-1540350394557-8d14678e7f91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80",
+      "tags": ["web", "React", "Firebase", "Tailwind CSS"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": true
+    },
+    {
+      "id": "portfolio-website",
+      "title": "Portfolio Website",
+      "description": "A responsive portfolio website built with Next.js",
+      "longDescription": "A modern portfolio website built with Next.js and Tailwind CSS. Features responsive design, dark mode support, and dynamic content loading from JSON data files.",
+      "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2128&q=80",
+      "tags": ["web", "Next.js", "TypeScript", "Tailwind CSS"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": true
+    }
+  ],
+  "all": [
+    {
+      "id": "ecommerce-platform",
+      "title": "E-commerce Platform",
+      "description": "A full-stack e-commerce platform built with React and Node.js",
+      "longDescription": "A comprehensive e-commerce solution that features product listings, user authentication, shopping cart functionality, checkout process, and admin dashboard for managing products and orders.",
+      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80",
+      "tags": ["web", "React", "Node.js", "MongoDB"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": true
+    },
+    {
+      "id": "task-management",
+      "title": "Task Management App",
+      "description": "A task management application with real-time updates",
+      "longDescription": "This task management application allows users to create, organize, and track their tasks with real-time updates. Features include drag-and-drop task organization, priority levels, due dates, and team collaboration.",
+      "image": "https://images.unsplash.com/photo-1540350394557-8d14678e7f91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80",
+      "tags": ["web", "React", "Firebase", "Tailwind CSS"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": true
+    },
+    {
+      "id": "portfolio-website",
+      "title": "Portfolio Website",
+      "description": "A responsive portfolio website built with Next.js",
+      "longDescription": "A modern portfolio website built with Next.js and Tailwind CSS. Features responsive design, dark mode support, and dynamic content loading from JSON data files.",
+      "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2128&q=80",
+      "tags": ["web", "Next.js", "TypeScript", "Tailwind CSS"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": true
+    },
+    {
+      "id": "fitness-tracker",
+      "title": "Fitness Tracker App",
+      "description": "A mobile application for tracking workouts and nutrition",
+      "longDescription": "A comprehensive fitness tracking application that helps users monitor their workouts, track nutrition intake, set fitness goals, and visualize progress over time with charts and statistics.",
+      "image": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "tags": ["mobile", "React Native", "Redux", "Firebase"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "ai-content-generator",
+      "title": "AI Content Generator",
+      "description": "A web app that uses AI to generate marketing content",
+      "longDescription": "An innovative web application that leverages AI models to generate high-quality marketing content including blog posts, social media captions, and email newsletters based on user inputs and preferences.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad979?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "tags": ["web", "AI", "React", "Python", "Flask"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "smart-home-dashboard",
+      "title": "Smart Home Dashboard",
+      "description": "A dashboard for monitoring and controlling smart home devices",
+      "longDescription": "A centralized dashboard for managing smart home devices, featuring real-time monitoring, automation rules, energy usage tracking, and remote control capabilities for all connected devices.",
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80",
+      "tags": ["web", "IoT", "React", "Node.js", "MQTT"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "travel-photo-gallery",
+      "title": "Travel Photo Gallery",
+      "description": "A responsive photo gallery app with filtering and animations",
+      "longDescription": "An elegant photo gallery application designed for travelers to showcase their adventures. Features include category filtering, smooth animations, image optimization, and location tagging.",
+      "image": "https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80",
+      "tags": ["design", "web", "React", "CSS", "Framer Motion"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "recipe-sharing-platform",
+      "title": "Recipe Sharing Platform",
+      "description": "A social platform for sharing and discovering recipes",
+      "longDescription": "A community-driven platform where food enthusiasts can share, discover, and save recipes. Features include user profiles, recipe categories, ingredient search, meal planning, and social sharing.",
+      "image": "https://images.unsplash.com/photo-1495546968767-f0573cca821e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "tags": ["web", "React", "Node.js", "MongoDB"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "weather-app",
+      "title": "Mobile Weather App",
+      "description": "A beautiful weather application with detailed forecasts",
+      "longDescription": "A visually stunning weather application that provides accurate forecasts, hourly updates, radar maps, and severe weather alerts. Features a clean, intuitive interface with dynamic backgrounds based on current conditions.",
+      "image": "https://images.unsplash.com/photo-1592210454359-9043f067919b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "tags": ["mobile", "React Native", "API", "UI/UX"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "brand-identity-design",
+      "title": "Brand Identity Design",
+      "description": "Complete brand identity package for a tech startup",
+      "longDescription": "A comprehensive brand identity design project for a technology startup, including logo design, color palette, typography, brand guidelines, business cards, letterheads, and social media templates.",
+      "image": "https://images.unsplash.com/photo-1600508774634-4e11d34730e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "tags": ["design", "Branding", "Figma", "Photoshop"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "crypto-dashboard",
+      "title": "Cryptocurrency Dashboard",
+      "description": "Real-time tracking and analytics for cryptocurrency portfolios",
+      "longDescription": "A comprehensive dashboard for cryptocurrency investors to track their portfolios, monitor market trends, and analyze performance. Features real-time price updates, historical charts, and customizable alerts.",
+      "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1978&q=80",
+      "tags": ["web", "React", "Chart.js", "API"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    },
+    {
+      "id": "educational-game",
+      "title": "Educational Mobile Game",
+      "description": "An interactive learning game for children",
+      "longDescription": "An engaging educational game designed to help children learn fundamental concepts in math, science, and language through interactive gameplay, challenges, and rewards.",
+      "image": "https://images.unsplash.com/photo-1588666309990-d68f08e3d4a6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80",
+      "tags": ["mobile", "game", "Unity", "C#"],
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "featured": false
+    }
+  ]
+} 

@@ -1,0 +1,162 @@
+{
+  "featured": [
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "icon": "FaDesktop",
+      "description": "Creating responsive and user-friendly websites using the latest technologies and frameworks.",
+      "detailedDescription": "Creating responsive and user-friendly websites using the latest technologies and frameworks. I develop custom websites from scratch, tailored to meet your specific business requirements.",
+      "features": [
+        "Custom website development",
+        "E-commerce solutions",
+        "Content management systems",
+        "Web application development"
+      ]
+    },
+    {
+      "id": "frontend-development",
+      "title": "Frontend Development",
+      "icon": "FaCode",
+      "description": "Building intuitive user interfaces with React, Next.js, and modern CSS frameworks.",
+      "detailedDescription": "Building intuitive user interfaces with React, Next.js, TypeScript and modern CSS frameworks. I create dynamic and interactive UI components that enhance user experience.",
+      "features": [
+        "React/Next.js development",
+        "UI component development",
+        "State management implementation",
+        "TypeScript integration"
+      ]
+    },
+    {
+      "id": "mobile-first",
+      "title": "Mobile-First Design",
+      "icon": "FaMobileAlt",
+      "description": "Ensuring websites perform flawlessly across all devices, from desktops to smartphones.",
+      "detailedDescription": "Ensuring websites perform flawlessly across all devices, from desktops to smartphones. I prioritize mobile responsiveness to reach the widest possible audience.",
+      "features": [
+        "Responsive web design",
+        "Cross-device compatibility",
+        "Touch-friendly interfaces",
+        "Progressive Web Apps (PWAs)"
+      ]
+    },
+    {
+      "id": "ui-ux-design",
+      "title": "UI/UX Design",
+      "icon": "FaPalette",
+      "description": "Crafting beautiful interfaces that provide exceptional user experiences.",
+      "detailedDescription": "Crafting beautiful interfaces that provide exceptional user experiences. I combine aesthetics with functionality to create designs that are both attractive and user-friendly.",
+      "features": [
+        "User interface design",
+        "User experience optimization",
+        "Wireframing and prototyping",
+        "Design system creation"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "id": "web-development",
+      "title": "Web Development",
+      "icon": "FaDesktop",
+      "description": "Creating responsive and user-friendly websites using the latest technologies and frameworks.",
+      "detailedDescription": "Creating responsive and user-friendly websites using the latest technologies and frameworks. I develop custom websites from scratch, tailored to meet your specific business requirements.",
+      "features": [
+        "Custom website development",
+        "E-commerce solutions",
+        "Content management systems",
+        "Web application development"
+      ]
+    },
+    {
+      "id": "frontend-development",
+      "title": "Frontend Development",
+      "icon": "FaCode",
+      "description": "Building intuitive user interfaces with React, Next.js, and modern CSS frameworks.",
+      "detailedDescription": "Building intuitive user interfaces with React, Next.js, TypeScript and modern CSS frameworks. I create dynamic and interactive UI components that enhance user experience.",
+      "features": [
+        "React/Next.js development",
+        "UI component development",
+        "State management implementation",
+        "TypeScript integration"
+      ]
+    },
+    {
+      "id": "mobile-first",
+      "title": "Mobile-First Design",
+      "icon": "FaMobileAlt",
+      "description": "Ensuring websites perform flawlessly across all devices, from desktops to smartphones.",
+      "detailedDescription": "Ensuring websites perform flawlessly across all devices, from desktops to smartphones. I prioritize mobile responsiveness to reach the widest possible audience.",
+      "features": [
+        "Responsive web design",
+        "Cross-device compatibility",
+        "Touch-friendly interfaces",
+        "Progressive Web Apps (PWAs)"
+      ]
+    },
+    {
+      "id": "ui-ux-design",
+      "title": "UI/UX Design",
+      "icon": "FaPalette",
+      "description": "Crafting beautiful interfaces that provide exceptional user experiences.",
+      "detailedDescription": "Crafting beautiful interfaces that provide exceptional user experiences. I combine aesthetics with functionality to create designs that are both attractive and user-friendly.",
+      "features": [
+        "User interface design",
+        "User experience optimization",
+        "Wireframing and prototyping",
+        "Design system creation"
+      ]
+    },
+    {
+      "id": "backend-development",
+      "title": "Backend Development",
+      "icon": "FaServer",
+      "description": "Developing robust server-side applications with Node.js and other backend technologies.",
+      "detailedDescription": "Developing robust server-side applications with Node.js and other backend technologies. I build secure, scalable, and maintainable backend systems that power your applications.",
+      "features": [
+        "Node.js/Express development",
+        "API development and integration",
+        "Database design and management",
+        "Authentication and authorization"
+      ]
+    },
+    {
+      "id": "seo-optimization",
+      "title": "SEO Optimization",
+      "icon": "FaSearch",
+      "description": "Improving your website's visibility on search engines to attract more visitors.",
+      "detailedDescription": "Improving your website's visibility on search engines to attract more visitors. I implement best practices to enhance your search engine rankings and drive organic traffic.",
+      "features": [
+        "Search engine optimization",
+        "Performance optimization",
+        "Technical SEO implementation",
+        "SEO content recommendations"
+      ]
+    },
+    {
+      "id": "performance-optimization",
+      "title": "Performance Optimization",
+      "icon": "FaRocket",
+      "description": "Enhancing website speed and performance to provide a better user experience.",
+      "detailedDescription": "Enhancing website speed and performance to provide a better user experience. I optimize code, images, and resources to ensure your website loads quickly and runs smoothly.",
+      "features": [
+        "Code optimization",
+        "Image optimization",
+        "Caching strategies",
+        "Core Web Vitals improvement"
+      ]
+    },
+    {
+      "id": "website-maintenance",
+      "title": "Website Maintenance",
+      "icon": "FaTools",
+      "description": "Providing ongoing support and maintenance to keep your website running smoothly.",
+      "detailedDescription": "Providing ongoing support and maintenance to keep your website running smoothly. I handle updates, bug fixes, and security patches to ensure your site remains secure and up-to-date.",
+      "features": [
+        "Regular updates and backups",
+        "Security monitoring",
+        "Bug fixes and troubleshooting",
+        "Content updates and management"
+      ]
+    }
+  ]
+} 

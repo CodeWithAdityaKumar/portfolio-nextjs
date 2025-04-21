@@ -1,0 +1,115 @@
+{
+  "technicalSkills": [
+    {
+      "name": "HTML5",
+      "icon": "FaHtml5",
+      "percentage": 95
+    },
+    {
+      "name": "CSS3",
+      "icon": "FaCss3Alt",
+      "percentage": 90
+    },
+    {
+      "name": "JavaScript",
+      "icon": "FaJs",
+      "percentage": 85
+    },
+    {
+      "name": "React",
+      "icon": "FaReact",
+      "percentage": 80
+    },
+    {
+      "name": "Node.js",
+      "icon": "FaNodeJs",
+      "percentage": 75
+    },
+    {
+      "name": "Python",
+      "icon": "FaPython",
+      "percentage": 70
+    },
+    {
+      "name": "MongoDB",
+      "icon": "FaDatabase",
+      "percentage": 65
+    },
+    {
+      "name": "Git",
+      "icon": "FaGitAlt",
+      "percentage": 85
+    },
+    {
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "percentage": 75
+    },
+    {
+      "name": "Next.js",
+      "icon": "SiNextdotjs",
+      "percentage": 80
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "SiTailwindcss",
+      "percentage": 90
+    },
+    {
+      "name": "RESTful APIs",
+      "icon": "FaServer",
+      "percentage": 85
+    }
+  ],
+  "tools": [
+    {
+      "name": "VS Code",
+      "icon": "FaTools"
+    },
+    {
+      "name": "Git",
+      "icon": "FaGitAlt"
+    },
+    {
+      "name": "GitHub",
+      "icon": "FaGithub"
+    },
+    {
+      "name": "Figma",
+      "icon": "FaFigma"
+    },
+    {
+      "name": "Adobe XD",
+      "icon": "SiAdobexd"
+    },
+    {
+      "name": "Postman",
+      "icon": "SiPostman"
+    },
+    {
+      "name": "MongoDB Compass",
+      "icon": "FaDatabase"
+    },
+    {
+      "name": "Chrome DevTools",
+      "icon": "FaChrome"
+    }
+  ],
+  "otherSkills": [
+    {
+      "title": "Education",
+      "icon": "FaGraduationCap",
+      "description": "Continuously expanding my knowledge through formal education and self-learning."
+    },
+    {
+      "title": "Work Experience",
+      "icon": "FaBriefcase",
+      "description": "Applying my skills in real-world projects and gaining valuable professional experience."
+    },
+    {
+      "title": "Languages",
+      "icon": "FaLanguage",
+      "description": "I'm passionate about learning new languages, both human and programming."
+    }
+  ]
+} 

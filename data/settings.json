@@ -1,0 +1,49 @@
+{
+  "siteTitle": "Aditya Kumar | Web Developer & Designer",
+  "siteDescription": "Portfolio of Aditya Kumar, a passionate web developer and designer specializing in creating beautiful and functional websites.",
+  "hero": {
+    "name": "Aditya Kumar",
+    "title": "Web Developer & Designer",
+    "description": "I build beautiful, responsive websites that don't just look good but perform exceptionally well.",
+    "typingTexts": [
+      "Web Developer",
+      "UI/UX Designer",
+      "Problem Solver",
+      "Creative Thinker"
+    ],
+    "ctaPrimary": {
+      "text": "Contact Me",
+      "url": "/contact"
+    },
+    "ctaSecondary": {
+      "text": "View Projects",
+      "url": "/projects"
+    }
+  },
+  "about": {
+    "shortBio": "I'm always looking for new and challenging projects to work on, and I'm always eager to learn new things. I'm a creative and innovative thinker, and I'm always looking for new ways to solve problems.",
+    "resumeUrl": "/resume.pdf",
+    "details": {
+      "name": "Aditya Kumar",
+      "pic": "Aditya Kumar",
+      "email": "ak6414119@gmail.com",
+      "location": "SLIET, Sangrur, Punjab",
+      "experience": "3+ Years",
+      "education": "B.Tech in Computer Science"
+    }
+  },
+  "contact": {
+    "email": "ak6514119@gmail.com",
+    "phone": "+91 9835380073",
+    "location": "Sant Longowal Institute of Engineering and Technology, Sangrur, Punjab, India",
+    "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3437.9024424301397!2d75.8229753!3d30.5724423!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3910d4a8c5c5c5c5%3A0x5c5c5c5c5c5c5c5c!2sSant%20Longowal%20Institute%20of%20Engineering%20and%20Technology!5e0!3m2!1sen!2sin!4v1709791234567!5m2!1sen!2sin",
+    "socialLinks": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "twitter": "https://twitter.com"
+    }
+  },
+  "footer": {
+    "copyrightText": "Aditya Kumar. All rights reserved. Made with ❤️ in India"
+  }
+} 
