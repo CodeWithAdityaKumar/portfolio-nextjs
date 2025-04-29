@@ -47,7 +47,7 @@ const Services = ({
   const displayServices = propServices || servicesFromData;
 
   return (
-    <section className="py-20 transition-colors duration-300 bg-gray-50 dark:bg-gray-900">
+    <section className="mt-10 py-20 transition-colors duration-300 bg-gray-50 dark:bg-gray-900">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -57,8 +57,8 @@ const Services = ({
           className="max-w-6xl mx-auto"
         >
           <div className="text-center mb-16">
-            <h1 className="text-3xl md:text-4xl font-bold mb-4">My <span className="text-gradient">Services</span></h1>
-            <div className="w-24 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
+            <h1 className="text-3xl md:text-4xl font-bold mb-4">My Services</h1>
+            {/* <div className="w-24 h-1 bg-primary mx-auto mt-4 rounded-full"></div> */}
             <p className="text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mt-4">
               {description}
             </p>
@@ -74,7 +74,7 @@ const Services = ({
                 viewport={{ once: true }}
                 className="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
               >
-                <div className="w-16 h-16 gradient-bg rounded-full flex items-center justify-center mb-6">
+                <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6">
                   {service.icon}
                 </div>
                 <h3 className="text-xl font-bold mb-3">{service.title}</h3>
@@ -84,7 +84,7 @@ const Services = ({
                 <ul className="space-y-2">
                   {service.features.map((feature, idx) => (
                     <li key={idx} className="flex items-start gap-2">
-                      <span className="text-gradient font-bold mt-1">•</span>
+                      <span className="text-primary font-bold mt-1">•</span>
                       <span className="text-gray-600 dark:text-gray-400">{feature}</span>
                     </li>
                   ))}
@@ -101,7 +101,7 @@ const Services = ({
             <div className="text-center">
               <Link
                 href={ctaButtonLink}
-                className="inline-flex items-center px-8 py-3 gradient-bg text-white rounded-lg hover:opacity-90 transition-all transform hover:scale-[1.02] font-medium"
+                className="inline-flex items-center px-8 py-3 bg-primary text-white rounded-lg hover:opacity-90 transition-all transform hover:scale-[1.02] font-medium"
               >
                 {ctaButtonText}
               </Link>
@@ -113,4 +113,4 @@ const Services = ({
   );
 };
 
-export default Services; 
+export default Services;

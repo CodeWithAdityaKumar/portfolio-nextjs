@@ -10,100 +10,60 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'E-commerce Platform',
-      description: 'A full-stack e-commerce platform built with React and Node.js',
-      image: 'https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80',
-      tags: ['web', 'React', 'Node.js', 'MongoDB'],
-      github: '#',
-      live: '#'
+      title: 'Endeavor : SLIET Clone using ReactJS',
+      description: 'A full clone and making it responsive of Endeavor website',
+      image: '/images/projects/Endeavour.png',
+      tags: ['web', 'React', 'CSS', 'JavaScript'],
+      // github: '#',
+      live: 'https://endeavoursliet.vercel.app/'
     },
     {
-      title: 'Task Management App',
-      description: 'A task management application with real-time updates',
-      image: 'https://images.unsplash.com/photo-1540350394557-8d14678e7f91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80',
-      tags: ['web', 'React', 'Firebase', 'Tailwind CSS'],
-      github: '#',
-      live: '#'
+      title: 'AK Chat App',
+      description: 'A real-time chat application',
+      image: '/images/projects/AKChatApp.png',
+      tags: ['web', 'NodeJS', 'EJS', 'CSS'],
+      github: 'https://github.com/CodeWithAdityaKumar/chatApp',
+      live: 'https://akchatapp-3qsl.onrender.com/'
+    },
+    {
+      title: 'The Vision Academy',
+      description: 'A full Stack school management system',
+      image: '/images/projects/TheVisionAcademy.png',
+      tags: ['web', 'Next.js', 'Firebase', 'Tailwind CSS'],
+      // github: '#',
+      live: 'https://thevisionacademy.vercel.app/'
     },
     {
       title: 'Portfolio Website',
-      description: 'A responsive portfolio website built with Next.js',
-      image: 'https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2128&q=80',
-      tags: ['web', 'Next.js', 'TypeScript', 'Tailwind CSS'],
-      github: '#',
-      live: '#'
+      description: 'A personal portfolio website of a Content Creator(Anuj Tiwari)',
+      image: '/images/projects/AnujTiwari.png',
+      tags: ['web', 'NextJS', 'Tailwind CSS', 'Firebase'],
+      // github: '#',
+      live: 'https://anujtiwariportfolio.vercel.app/'
     },
     {
-      title: 'Fitness Tracker App',
-      description: 'A mobile application for tracking workouts and nutrition',
-      image: 'https://images.unsplash.com/photo-1605296867304-46d5465a13f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      tags: ['mobile', 'React Native', 'Redux', 'Firebase'],
-      github: '#',
-      live: '#'
+      title: 'AKMovies4UPro',
+      description: 'A movie streaming platform with a user-friendly interface',
+      image: '/images/projects/AKMovies4UPro.png',
+      tags: ['web', 'NextJS', 'Tailwind CSS', 'Shadcn UI', 'Firebase'],
+      // github: '#',
+      live: 'https://akmovies4upro.vercel.app/'
     },
     {
-      title: 'AI Content Generator',
-      description: 'A web app that uses AI to generate marketing content',
-      image: 'https://images.unsplash.com/photo-1677442136019-21780ecad979?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      tags: ['web', 'AI', 'React', 'Python', 'Flask'],
-      github: '#',
-      live: '#'
+      title: 'SketchUp Hindi',
+      description: 'A website for a YouTube channel with a focus on SketchUp tutorials',
+      image: '/images/projects/SketchupHindi.png',
+      tags: ['web', 'HTML', 'CSS', 'JavaScript', 'Firebase'],
+      // github: '#',
+      live: 'https://sketchuphindi.com/'
     },
     {
-      title: 'Smart Home Dashboard',
-      description: 'A dashboard for monitoring and controlling smart home devices',
-      image: 'https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80',
-      tags: ['web', 'IoT', 'React', 'Node.js', 'MQTT'],
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Travel Photo Gallery',
-      description: 'A responsive photo gallery app with filtering and animations',
-      image: 'https://images.unsplash.com/photo-1527631746610-bca00a040d60?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80',
-      tags: ['design', 'web', 'React', 'CSS', 'Framer Motion'],
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Recipe Sharing Platform',
-      description: 'A social platform for sharing and discovering recipes',
-      image: 'https://images.unsplash.com/photo-1495546968767-f0573cca821e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      tags: ['web', 'React', 'Node.js', 'MongoDB'],
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Mobile Weather App',
-      description: 'A beautiful weather application with detailed forecasts',
-      image: 'https://images.unsplash.com/photo-1592210454359-9043f067919b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      tags: ['mobile', 'React Native', 'API', 'UI/UX'],
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Brand Identity Design',
-      description: 'Complete brand identity package for a tech startup',
-      image: 'https://images.unsplash.com/photo-1600508774634-4e11d34730e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      tags: ['design', 'Branding', 'Figma', 'Photoshop'],
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Cryptocurrency Dashboard',
-      description: 'Real-time tracking and analytics for cryptocurrency portfolios',
-      image: 'https://images.unsplash.com/photo-1621761191319-c6fb62004040?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1978&q=80',
-      tags: ['web', 'React', 'Chart.js', 'API'],
-      github: '#',
-      live: '#'
-    },
-    {
-      title: 'Educational Mobile Game',
-      description: 'An interactive learning game for children',
-      image: 'https://images.unsplash.com/photo-1588666309990-d68f08e3d4a6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80',
-      tags: ['mobile', 'game', 'Unity', 'C#'],
-      github: '#',
-      live: '#'
+      title: 'Voice Control Car',
+      description: 'A website for a YouTube channel with a focus on SketchUp tutorials',
+      image: '/images/projects/VoiceControlCar.png',
+      tags: ['IoT', 'C++', 'Arduino'],
+      // github: '#',
+      // live: '#'
     }
   ];
 
@@ -181,6 +141,8 @@ const Projects = () => {
                     ))}
                   </div>
                   <div className="flex gap-4">
+
+                    {project.github && (
                     <a
                       href={project.github}
                       target="_blank"
@@ -190,6 +152,8 @@ const Projects = () => {
                       <FaGithub />
                       <span>Code</span>
                     </a>
+                    )}
+                    {project.live && (
                     <a
                       href={project.live}
                       target="_blank"
@@ -199,6 +163,7 @@ const Projects = () => {
                       <FaExternalLinkAlt />
                       <span>Live Demo</span>
                     </a>
+                    )}
                   </div>
                 </div>
               </motion.div>

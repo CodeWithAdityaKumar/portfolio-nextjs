@@ -58,7 +58,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-start">
             <Link
               href={ctaPrimary.url}
-              className="px-5 py-2.5 bg-primary text-white rounded-lg hover:bg-primary-dark transition-all duration-300 transform hover:scale-105 text-sm md:text-base w-fit"
+              className="px-7 md:px-5 py-2.5 bg-primary text-white rounded-lg hover:bg-primary-dark transition-all duration-300 transform hover:scale-105 text-sm md:text-base w-fit"
             >
               {ctaPrimary.text}
             </Link>

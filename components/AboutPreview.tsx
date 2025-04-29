@@ -43,13 +43,13 @@ const AboutPreview = ({
           className="max-w-6xl mx-auto"
         >
           <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-2">About <span className="text-gradient">Me</span></h2>
-            <div className="w-24 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-2">About Me</h2>
+            {/* <div className="w-24 h-1 bg-primary mx-auto mt-4 rounded-full"></div> */}
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="shadow-xl rounded-lg overflow-hidden relative max-w-md mx-auto md:mx-0">
-              <div className="absolute -inset-0.5 bg-gradient-to-r from-primary to-purple-600 rounded-lg blur opacity-20 animate-pulse"></div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-0 items-center">
+            <div className="shadow-xl rounded-lg overflow-hidden relative max-w-md md:max-w-xs mx-auto md:mx-0">
+              <div className="absolute -inset-0.5 bg-primary rounded-lg blur opacity-20 animate-pulse"></div>
               <div className="relative">
                 <Image
                   src={displayImage}
@@ -61,12 +61,12 @@ const AboutPreview = ({
               </div>
             </div>
 
-            <div className="space-y-6">
+            <div className="space-y-4">
               <div className="bg-white dark:bg-gray-800 p-6 md:p-8 rounded-xl shadow-lg">
-                <h3 className="text-2xl font-semibold mb-4">
+                <h3 className="text-2xl font-semibold mb-4 ">
                   I&apos;m {displayName} and I&apos;m a{' '}
-                  <br className='md:hidden' />
-                  <span className="text-gradient">
+                  <br/>
+                  <span className="text-primary">
                     <TypeAnimation
                       sequence={
                         displayRoles.reduce((acc: (string | number)[], role) => {
@@ -85,14 +85,14 @@ const AboutPreview = ({
                 <div className="flex flex-wrap gap-4">
                   <Link
                     href="/about"
-                    className="inline-flex items-center px-6 py-3 rounded-lg gradient-bg text-white hover:opacity-90 transition-all transform hover:scale-[1.02] font-medium"
+                    className="inline-flex items-center px-6 py-3 rounded-lg bg-primary text-white hover:opacity-90 transition-all transform hover:scale-[1.02] font-medium"
                   >
                     <span>More About Me</span>
                     <FaArrowRight className="ml-2 text-sm" />
                   </Link>
                   <Link
                     href={displayCvLink}
-                    className="inline-flex items-center px-6 py-3 rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white hover:bg-gray-300 dark:hover:bg-gray-600 transition-all transform hover:scale-[1.02] font-medium"
+                    className="inline-flex items-center px-7 md:px-6 py-3 rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-white hover:bg-gray-300 dark:hover:bg-gray-600 transition-all transform hover:scale-[1.02] font-medium"
                     target="_blank"
                   >
                     <FaDownload className="mr-2 text-sm" />
@@ -108,4 +108,4 @@ const AboutPreview = ({
   );
 };
 
-export default AboutPreview; 
+export default AboutPreview;

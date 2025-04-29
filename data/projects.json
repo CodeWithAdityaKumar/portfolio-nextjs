@@ -1,8 +1,8 @@
 {
   "featured": [
     {
-      "id": "ecommerce-platform",
-      "title": "E-commerce Platform",
+      "id": "endeavour-website-clone",
+      "title": "Endeavor : SLIET Clone using ReactJS",
       "description": "A full-stack e-commerce platform built with React and Node.js",
       "longDescription": "A comprehensive e-commerce solution that features product listings, user authentication, shopping cart functionality, checkout process, and admin dashboard for managing products and orders.",
       "image": "https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80",
@@ -36,8 +36,8 @@
   ],
   "all": [
     {
-      "id": "ecommerce-platform",
-      "title": "E-commerce Platform",
+      "id": "endeavour-website-clone",
+      "title": "Endeavor : SLIET Clone using ReactJS",
       "description": "A full-stack e-commerce platform built with React and Node.js",
       "longDescription": "A comprehensive e-commerce solution that features product listings, user authentication, shopping cart functionality, checkout process, and admin dashboard for managing products and orders.",
       "image": "https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2089&q=80",

@@ -14,7 +14,6 @@ import {
   FaTools
 } from 'react-icons/fa';
 import { SiTypescript, SiNextdotjs, SiTailwindcss } from 'react-icons/si';
-import Link from 'next/link';
 import skillsData from '@/data/skills.json';
 import { IconType } from 'react-icons';
 
@@ -49,11 +48,11 @@ const SkillsPreview = () => {
           viewport={{ once: true }}
         >
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold">My <span className="text-gradient">Skills</span></h2>
-            <div className="w-24 h-1 gradient-bg mx-auto mt-4 rounded-full"></div>
-            <p className="text-gray-600 dark:text-gray-300 mt-4 max-w-2xl mx-auto">
+          <h1 className="text-4xl md:text-5xl font-bold text-center mb-12">My Skills</h1>
+            {/* <div className="w-24 h-1 bg-primary mx-auto mt-4 rounded-full"></div> */}
+            {/* <p className="text-gray-600 dark:text-gray-300 mt-4 max-w-2xl mx-auto">
               I&apos;ve worked with a variety of technologies in the web development world. Here&apos;s my tech stack:
-            </p>
+            </p> */}
           </div>
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
@@ -75,7 +74,7 @@ const SkillsPreview = () => {
                   <h3 className="text-xl font-semibold">{skill.name}</h3>
                   <div className="mt-3 relative h-2 bg-gray-200 dark:bg-gray-700 rounded-full">
                     <div
-                      className="absolute top-0 left-0 h-2 rounded-full gradient-bg"
+                      className="absolute top-0 left-0 h-2 rounded-full bg-primary"
                       style={{ width: `${skill.percentage}%` }}
                     ></div>
                   </div>
@@ -83,19 +82,10 @@ const SkillsPreview = () => {
               );
             })}
           </div>
-
-          <div className="mt-12 text-center">
-            <Link
-              href="/skills"
-              className="inline-block px-8 py-3 bg-primary text-white rounded-lg hover:bg-primary-dark transition-all duration-300 transform hover:scale-105"
-            >
-              View All Skills
-            </Link>
-          </div>
         </motion.div>
       </div>
     </section>
   );
 };
 
-export default SkillsPreview; 
+export default SkillsPreview;

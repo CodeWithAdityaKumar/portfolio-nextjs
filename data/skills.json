@@ -3,12 +3,12 @@
     {
       "name": "HTML5",
       "icon": "FaHtml5",
-      "percentage": 95
+      "percentage": 90
     },
     {
       "name": "CSS3",
       "icon": "FaCss3Alt",
-      "percentage": 90
+      "percentage": 60
     },
     {
       "name": "JavaScript",
@@ -18,17 +18,17 @@
     {
       "name": "React",
       "icon": "FaReact",
-      "percentage": 80
+      "percentage": 70
     },
     {
       "name": "Node.js",
       "icon": "FaNodeJs",
-      "percentage": 75
+      "percentage": 70
     },
     {
       "name": "Python",
       "icon": "FaPython",
-      "percentage": 70
+      "percentage": 10
     },
     {
       "name": "MongoDB",
@@ -38,12 +38,12 @@
     {
       "name": "Git",
       "icon": "FaGitAlt",
-      "percentage": 85
+      "percentage": 75
     },
     {
       "name": "TypeScript",
       "icon": "SiTypescript",
-      "percentage": 75
+      "percentage": 45
     },
     {
       "name": "Next.js",
@@ -58,7 +58,7 @@
     {
       "name": "RESTful APIs",
       "icon": "FaServer",
-      "percentage": 85
+      "percentage": 65
     }
   ],
   "tools": [

@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { FaDesktop, FaCode, FaMobileAlt, FaPalette } from 'react-icons/fa';
+import { FaDesktop, FaCode, FaMobileAlt, FaServer } from 'react-icons/fa';
 // import Link from 'next/link';
 
 const ServicesPreview = () => {
@@ -17,15 +17,21 @@ const ServicesPreview = () => {
       description: 'Building intuitive user interfaces with React, Next.js, and modern CSS frameworks.',
     },
     {
+      icon: <FaServer className="text-4xl text-primary" />,
+      title: 'Backend Development',
+      description: 'Developing robust server-side applications with Node.js and other backend technologies.',
+    },
+    {
       icon: <FaMobileAlt className="text-4xl text-primary" />,
       title: 'Mobile-First Design',
       description: 'Ensuring websites perform flawlessly across all devices, from desktops to smartphones.',
     },
-    {
-      icon: <FaPalette className="text-4xl text-primary" />,
-      title: 'UI/UX Design',
-      description: 'Crafting beautiful interfaces that provide exceptional user experiences.',
-    },
+    // {
+    //   icon: <FaPalette className="text-4xl text-primary" />,
+    //   title: 'UI/UX Design',
+    //   description: 'Crafting beautiful interfaces that provide exceptional user experiences.',
+    // },
+    
   ];
 
   return (

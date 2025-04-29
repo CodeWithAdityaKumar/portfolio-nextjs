@@ -1,35 +1,35 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
+import {FaExternalLinkAlt } from 'react-icons/fa';
 // import Link from 'next/link';
 import Image from 'next/image';
 
 const ProjectsPreview = () => {
   const recentProjects = [
     {
-      title: 'Portfolio Website',
-      description: 'A responsive portfolio website built with Next.js',
-      image: 'https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2128&q=80',
-      tags: ['Next.js', 'TypeScript', 'Tailwind CSS'],
-      github: '#',
-      live: '#'
+      title: 'The Vision Academy',
+      description: 'A full Stack school management system',
+      image: '/images/projects/TheVisionAcademy.png',
+      tags: ['web', 'Next.js', 'Firebase', 'Tailwind CSS'],
+      // github: '#',
+      live: 'https://thevisionacademy.vercel.app/'
     },
     {
-      title: 'AI Content Generator',
-      description: 'A web app that uses AI to generate marketing content',
-      image: 'https://images.unsplash.com/photo-1677442136019-21780ecad979?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      tags: ['React', 'Python', 'Flask'],
-      github: '#',
-      live: '#'
+      title: 'AKMovies4UPro',
+      description: 'A movie streaming platform with a user-friendly interface',
+      image: '/images/projects/AKMovies4UPro.png',
+      tags: ['web', 'NextJS', 'Tailwind CSS', 'Shadcn UI', 'Firebase'],
+      // github: '#',
+      live: 'https://akmovies4upro.vercel.app/'
     },
     {
-      title: 'Smart Home Dashboard',
-      description: 'A dashboard for monitoring and controlling smart home devices',
-      image: 'https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80',
-      tags: ['React', 'Node.js', 'MQTT'],
-      github: '#',
-      live: '#'
+      title: 'Endeavor : SLIET Clone using ReactJS',
+      description: 'A full clone and making it responsive of Endeavor website',
+      image: '/images/projects/Endeavour.png',
+      tags: ['web', 'React', 'CSS', 'JavaScript'],
+      // github: '#',
+      live: 'https://endeavoursliet.vercel.app/'
     },
   ];
 
@@ -80,15 +80,13 @@ const ProjectsPreview = () => {
                     ))}
                   </div>
                   <div className="flex gap-4">
-                    <a
-                      href={project.github}
+                    {/* <a href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-primary transition-colors"
-                    >
+                      className="flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" >
                       <FaGithub />
                       <span>Code</span>
-                    </a>
+                    </a> */}
                     <a
                       href={project.live}
                       target="_blank"

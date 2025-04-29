@@ -1,10 +1,20 @@
 'use client';
 
 import Link from 'next/link';
-import { FaGithub, FaLinkedin, FaTwitter, FaHeart, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaTwitter, FaHeart, FaEnvelope, FaPhone, FaMapMarkerAlt, FaWhatsapp, FaInstagram } from 'react-icons/fa';
 import { motion } from 'framer-motion';
+import { useRouter } from 'next/navigation';
 
 const Footer = () => {
+
+
+  const router = useRouter();
+
+  const handleClick = () => {
+    router.push('/contact'); // Redirects to /target-page
+  };
+
+
   return (
     <footer className="bg-gray-100 dark:bg-gray-800 py-16 transition-colors duration-300">
       <div className="container mx-auto px-4">
@@ -19,7 +29,7 @@ const Footer = () => {
             </p>
             <div className="flex space-x-3">
               <a 
-                href="https://github.com" 
+                href="https://github.com/CodeWithAdityaKumar" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary hover:text-white transition-all duration-300"
@@ -28,7 +38,7 @@ const Footer = () => {
                 <FaGithub size={16} />
               </a>
               <a 
-                href="https://linkedin.com" 
+                href="https://www.linkedin.com/in/aditya-kumar-536019289/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary hover:text-white transition-all duration-300"
@@ -37,13 +47,31 @@ const Footer = () => {
                 <FaLinkedin size={16} />
               </a>
               <a 
-                href="https://twitter.com" 
+                href="https://x.com/Adityak23482293" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary hover:text-white transition-all duration-300"
                 aria-label="Twitter"
               >
                 <FaTwitter size={16} />
+              </a>
+              <a 
+                href="https://www.instagram.com/wishmaster_ak" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary hover:text-white transition-all duration-300"
+                aria-label="Instagram"
+              >
+                <FaInstagram size={16} />
+              </a>
+              <a 
+                href="https://wa.me/919835380073" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:bg-primary hover:text-white transition-all duration-300"
+                aria-label="WhatsApp"
+              >
+                <FaWhatsapp size={16} />
               </a>
             </div>
           </div>
@@ -117,19 +145,20 @@ const Footer = () => {
             <p className="text-gray-600 dark:text-gray-400 mb-4">
               Subscribe to my newsletter for updates on my latest projects and tech articles.
             </p>
-            <form className="flex">
+            <div className="flex">
               <input 
                 type="email" 
                 placeholder="Your email" 
                 className="px-2 py-2 rounded-l-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-primary flex-1"
               />
               <button 
-                type="submit" 
+                type="button" 
                 className="bg-primary text-white px-2 py-2 rounded-r-lg hover:bg-primary-dark transition-colors whitespace-nowrap"
+                onClick={handleClick}
               >
                 Subscribe
               </button>
-            </form>
+            </div>
           </div>
         </div>
         

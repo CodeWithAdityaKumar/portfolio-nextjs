@@ -74,6 +74,8 @@ export interface ContactSettings {
     github: string;
     linkedin: string;
     twitter: string;
+    instagram: string;
+    whatsapp: string;
   };
 }
 
